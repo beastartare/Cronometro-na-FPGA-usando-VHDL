@@ -1,0 +1,33 @@
+### UCF do Projeto Cronômetro Decrescente
+
+NET "clock" LOC = A8; # pino de entrada do clock
+
+# BOTOES
+NET "reset" LOC = J13; # reset associado ao BTN0
+NET "carga" LOC = K13; # sinal carga associado ao BTN2
+NET "conta" LOC = K12; # sinal conta associado ao BTN3
+
+# CHAVES
+NET "chaves[6]" LOC = M15; 
+NET "chaves[5]" LOC = M16;
+NET "chaves[4]" LOC = L15;
+NET "chaves[3]" LOC = K15;
+NET "chaves[2]" LOC = K16;
+NET "chaves[1]" LOC = J16;
+NET "chaves[0]" LOC = N15;
+
+# ANODO DE CADA DISPLAY
+NET "an[3]" LOC = F12; # AN3
+NET "an[2]" LOC = G13; # AN2
+NET "an[1]" LOC = G12; # AN1
+NET "an[0]" LOC = G14; # AN0
+
+# SEGMENTOS
+NET "dec_ddp[7]" LOC = F13; # CA
+NET "dec_ddp[6]" LOC = E13; # CB
+NET "dec_ddp[5]" LOC = G15; # CC
+NET "dec_ddp[4]" LOC = H13; # CD
+NET "dec_ddp[3]" LOC = J14; # CE
+NET "dec_ddp[2]" LOC = E14; # CF
+NET "dec_ddp[1]" LOC = G16; # CG
+NET "dec_ddp[0]" LOC = H14; # DP

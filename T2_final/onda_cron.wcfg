@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="/home/ise/ise_proj/T2/cronometro/tb_cron_dec_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_unsigned" />
+            <top_module name="tb_cron_dec" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="13" />
+   <wvobject fp_name="divider11" type="divider">
+      <obj_property name="label">entradas</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/clock" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clock</obj_property>
+      <obj_property name="ObjectShortName">clock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/uut/clock_1hz" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clock_1hz</obj_property>
+      <obj_property name="ObjectShortName">clock_1hz</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff00ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/reset" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/carga" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">carga</obj_property>
+      <obj_property name="ObjectShortName">carga</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/conta" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">conta</obj_property>
+      <obj_property name="ObjectShortName">conta</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/chaves" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">chaves[6:0]</obj_property>
+      <obj_property name="ObjectShortName">chaves[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider12" type="divider">
+      <obj_property name="label">estados</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/uut/ea" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">ea</obj_property>
+      <obj_property name="ObjectShortName">ea</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/uut/pe" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">pe</obj_property>
+      <obj_property name="ObjectShortName">pe</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider13" type="divider">
+      <obj_property name="label">saidas</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/uut/min" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">min</obj_property>
+      <obj_property name="ObjectShortName">min</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cron_dec/uut/seg" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">seg</obj_property>
+      <obj_property name="ObjectShortName">seg</obj_property>
+   </wvobject>
+</wave_config>
