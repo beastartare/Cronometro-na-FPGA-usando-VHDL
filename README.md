@@ -1,1 +1,1 @@
-# Cronometro-na-FPGA-usando-VHDL
+# Cronometro-VHDL
